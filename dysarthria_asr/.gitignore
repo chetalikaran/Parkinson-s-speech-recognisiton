@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Private caregiver records and recordings
+data/speechcare.sqlite3
+data/*.sqlite3
+data/corrections.jsonl
+data/audio/
+data/mdvr_kcl/
+*.wav
+
+# Model checkpoints and experiment outputs
+runs/
+checkpoints/
+*.safetensors
+*.pt
+*.pth
+*.bin
+
+# Kaggle credentials
+kaggle.json
+.kaggle/
+data/*.jsonl

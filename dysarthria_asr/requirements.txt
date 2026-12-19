@@ -1,0 +1,16 @@
+torch>=2.1
+transformers>=4.40
+peft>=0.10
+datasets>=2.18
+jiwer>=3.0
+librosa>=0.10
+soundfile>=0.12
+sentence-transformers>=2.6
+gradio==6.33.1
+numpy
+scipy
+pytest
+# optional: praat-parselmouth, opensmile
+
+scikit-learn>=1.4
+joblib>=1.3
